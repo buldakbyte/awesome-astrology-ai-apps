@@ -38,11 +38,15 @@ A curated list of awesome AI-powered astrology apps, tools, and resources to exp
 
 ## APIs
 
-### 1. [Astrology API](https://astrology-api.example.com)
+### 1. [Vedika API](https://vedika.io)
+- **Description:** Vedic astrology API with AI-powered chatbot for wellness and spiritual apps.
+- **Usage:** 108+ endpoints for horoscopes, kundali (birth charts), panchang, dasha periods, compatibility matching, and AI astrology chat. Supports 22 languages.
+
+### 2. [Astrology API](https://astrology-api.example.com)
 - **Description:** Provides data for horoscopes, planetary positions, and more.
 - **Usage:** Fetch daily predictions and zodiac compatibility scores.
 
-### 2. [Cosmic Data API](https://cosmic-data-api.example.com)
+### 3. [Cosmic Data API](https://cosmic-data-api.example.com)
 - **Description:** Real-time planetary data for developers.
 - **Usage:** Create custom astrology apps with accurate celestial data.
 
