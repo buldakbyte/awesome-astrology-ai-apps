@@ -34,6 +34,10 @@ A curated list of awesome AI-powered astrology apps, tools, and resources to exp
 - **Description:** Tarot card reading of the future!
 - **Features:** Get a free tarot card reading.
 
+### 5. [Vedic Astrology Chart](https://vedicastrologychart.net)
+- **Description:** Generate a sidereal Vedic birth chart in the browser from birth date, time, and location.
+- **Features:** Birth-chart generation with Vedic chart output.
+
 ---
 
 ## APIs
