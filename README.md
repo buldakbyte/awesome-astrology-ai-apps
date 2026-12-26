@@ -34,6 +34,10 @@ A curated list of awesome AI-powered astrology apps, tools, and resources to exp
 - **Description:** Tarot card reading of the future!
 - **Features:** Get a free tarot card reading.
 
+### 5. [Tarot & Horoscope AI](https://play.google.com/store/apps/details?id=com.play3rs.psychicchat&referrer=utm_source%3Dgithub%26utm_medium%3Dawesome-list%26utm_campaign%3Dawesome-astrology-ai-apps)
+- **Description:** Android app for AI tarot readings and an AI astrology chat (free with ads, optional subscription).
+- **Features:** Tarot spreads and yes/no tarot, daily horoscope, zodiac compatibility, numerology, plus a free web [zodiac sign calculator](https://z-ax.com/psychicchat/zodiac-sign-calculator/).
+
 ---
 
 ## APIs
